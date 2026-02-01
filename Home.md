@@ -1,5 +1,5 @@
-# Welcome to the coder-templates wiki!
+Welcome to the coder-templates wiki!
 
-## Templates
+# Templates
 
-- [ai-dev](Templates/ai-dev)
+- [AI Development (ai-dev)](Templates/ai-dev)
