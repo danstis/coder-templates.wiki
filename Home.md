@@ -2,4 +2,4 @@ Welcome to the coder-templates wiki!
 
 ## Templates
 
-[AI Development](./ai-dev)
+[ai-dev](Templates/ai-dev)
